@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0d1117;
+  color: #e6edf3;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 15px;
+}
+
+.container > h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #58a6ff;
+}
+
+form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+input {
+  flex: 1;
+  padding: 13px;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  background: #0d1117;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #58a6ff;
+}
+
+button {
+  padding: 13px 25px;
+  background: #238636;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2ea043;
+}
+
+.profile {
+  display: flex;
+  justify-content: center;
+}
+
+.profile-data {
+  width: 100%;
+  text-align: center;
+  padding: 25px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.profile-data img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 3px solid #58a6ff;
+  margin-bottom: 15px;
+}
+
+.profile-data h2 {
+  color: #58a6ff;
+  margin: 10px 0;
+}
+
+.profile-data a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #21262d;
+  color: #58a6ff;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.profile-data a:hover {
+  background: #30363d;
+}
+
+.repo {
+  margin-top: 20px;
+}
+
+.repo h1 {
+  color: #58a6ff;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.repo h2 {
+  font-size: 17px;
+  font-weight: normal;
+  margin-bottom: 12px;
+  padding: 15px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+}
+
+.repo a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+.repo a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .profile-data img {
+    width: 100px;
+    height: 100px;
+  }
+}
